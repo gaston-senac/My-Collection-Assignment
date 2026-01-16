@@ -1,106 +1,117 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
 
 body {
-    font-family: 'Inter', sans-serif;
-    margin: 0;
-    background-color: #e9ecef; /* Slightly warmer light gray */
-    color: #212529;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  background-color: #e9ecef; /* Slightly warmer light gray */
+  color: #212529;
 }
 
-header, footer {
-    background-color: #343a40; /* Softer dark gray */
-    color: #dee2e6; /* Lighter off-white */
-    text-align: center;
-    padding: 2rem 0;
+header,
+footer {
+  /* background-color: #343a40; /* Softer dark gray */
+  background-color: yellow; /* Medium dark gray */
+  /* color: #dee2e6; /* Lighter off-white */
+  color: #5e5f5f;
+  text-align: center;
+  padding: 2rem 0;
 }
 
 main {
-    padding: 3rem 1.5rem;
-    max-width: 1200px;
-    margin: 0 auto;
+  padding: 3rem 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
 }
 
 .gallery-item {
-    background-color: #ffffff;
-    border-radius: 10px;
-    overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start; /* Align content to the top */
-    align-items: center;
-    height: 100%;
-    text-align: center; /* Center h2 text */
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Align content to the top */
+  align-items: center;
+  height: 100%;
+  text-align: center; /* Center h2 text */
 }
 
 .gallery-item:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
 }
 
 .gallery-item a {
-    text-decoration: none;
-    color: #212529;
-    display: flex;
-    flex-direction: column;
-    height: 100%;
+  text-decoration: none;
+  color: #212529;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
 
 .gallery-item img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-    object-fit: contain; /* Ensure the whole image is visible */
-    margin-bottom: 1rem; /* Add some space between image and h2 */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain; /* Ensure the whole image is visible */
+  margin-bottom: 1rem; /* Add some space between image and h2 */
 }
 
 .gallery-item h2 {
-    margin: 1.5rem 1rem;
-    font-size: 1.25rem;
+  margin: 1.5rem 1rem;
+  font-size: 1.25rem;
 }
 
 .item-page {
-    text-align: center;
-    padding: 2rem;
-    background-color: #ffffff;
-    border-radius: 10px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 .item-page img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 10px;
-    margin-bottom: 2rem;
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 2rem;
 }
 
 .item-page p {
-    font-size: 1.1rem;
-    line-height: 1.6;
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .item-page a {
-    display: inline-block;
-    margin-top: 2rem;
-    padding: 0.75rem 1.5rem;
-    background-color: #28a745; /* Muted green */
-    color: #fff;
-    text-decoration: none;
-    border-radius: 50px; /* Pill-shaped button */
-    font-weight: bold;
-    transition: background-color 0.2s ease;
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #28a745; /* Muted green */
+  color: #fff;
+  text-decoration: none;
+  border-radius: 50px; /* Pill-shaped button */
+  font-weight: bold;
+  transition: background-color 0.2s ease;
 }
 
 .item-page a:hover {
-    background-color: #218838; /* Darker green for hover */
+  background-color: #218838; /* Darker green for hover */
+}
+
+.item-page ul {
+  width: 50%; /* Set a specific width */
+  margin: 0 auto; /* Center the block horizontally */
+  padding: 0; /* Optional: adjust default padding */
+  list-style: none;
 }
